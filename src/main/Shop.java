@@ -524,6 +524,16 @@ public class Shop {
 		inventory.remove(product);
 		numberProducts--;
 	}
+
+	/**
+	 * update a product of inventory
+	 *
+	 * @param product
+	 */
+	public void updateProduct(Product product) {
+		// update product in table
+		dao.updateProduct(product);
+	}
 	
 	
 

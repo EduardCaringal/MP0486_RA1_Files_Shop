@@ -42,4 +42,11 @@ public interface Dao {
 	 */
 	public void deleteProduct(int productId);
 
+	/**
+	 * update a product in the data source
+	 *
+	 * @param product to update
+	 */
+	public void updateProduct(Product product);
+
 }
