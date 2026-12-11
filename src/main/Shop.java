@@ -512,6 +512,18 @@ public class Shop {
 		inventory.add(product);
 		numberProducts++;
 	}
+
+	/**
+	 * delete a product from inventory
+	 *
+	 * @param product
+	 */
+	public void deleteProduct(Product product) {
+		// delete product in table
+		dao.deleteProduct(product.getId());
+		inventory.remove(product);
+		numberProducts--;
+	}
 	
 	
 

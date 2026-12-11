@@ -35,4 +35,11 @@ public interface Dao {
 	 */
 	public void addProduct(Product product);
 
+	/**
+	 * delete a product from the data source
+	 *
+	 * @param productId id of the product to delete
+	 */
+	public void deleteProduct(int productId);
+
 }
