@@ -27,5 +27,12 @@ public interface Dao {
 	 * @return
 	 */
 	public boolean writeInventory(ArrayList<Product> inventory);
-	
+
+	/**
+	 * add a new product in the data source
+	 *
+	 * @param product to add
+	 */
+	public void addProduct(Product product);
+
 }
