@@ -122,4 +122,10 @@ public class DaoImplFile implements Dao {
 		}
 	}
 
+	@Override
+	public void addProduct(Product product) {
+		// TODO Auto-generated method stub
+
+	}
+
 }
