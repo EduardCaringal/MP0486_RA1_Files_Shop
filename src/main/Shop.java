@@ -283,13 +283,9 @@ public class Shop {
 		Product product = findProduct(name);
 
 		if (product != null) {
-			// remove it
-			if (inventory.remove(product)) {
-				System.out.println("El producto " + name + " ha sido eliminado");
-
-			} else {
-				System.out.println("No se ha encontrado el producto con nombre " + name);
-			}
+			// remove it from inventory and table
+			deleteProduct(product);
+			System.out.println("El producto " + name + " ha sido eliminado");
 		} else {
 			System.out.println("No se ha encontrado el producto con nombre " + name);
 		}
@@ -310,6 +306,8 @@ public class Shop {
 			int stock = scanner.nextInt();
 			// update stock product
 			product.setStock(product.getStock() + stock);
+			// update product in table
+			updateProduct(product);
 			System.out.println("El stock del producto " + name + " ha sido actualizado a " + product.getStock());
 
 		} else {
